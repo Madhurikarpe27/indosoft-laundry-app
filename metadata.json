@@ -1,0 +1,6 @@
+{
+  "name": "Indosoft Laundry App — सोपं लॉन्ड्री",
+  "description": "महाराष्ट्रातील इस्त्री व लॉन्ड्री दुकानदारांसाठी सोपं, जलद आणि मोबाईल-फर्स्ट बिलिंग व ग्राहक व्यवस्थापन अ‍ॅप.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
